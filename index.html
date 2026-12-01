@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taller de herramientas</title>
+<meta name="description" content="Herramientas pequeñas, gratuitas y de código abierto para desarrolladores y negocios. Free small open-source developer tools.">
+<style>
+:root{color-scheme:light dark;--bg:#fbfbfd;--card:#fff;--fg:#1d1d1f;--mu:#6e6e73;--ln:#e5e5ea;--ac:#0071e3}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--fg:#f5f5f7;--mu:#98989d;--ln:#2c2c2e;--ac:#2997ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,"SF Pro Text","Helvetica Neue",sans-serif}
+main{max-width:860px;margin:0 auto;padding:0 20px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}nav b{font-size:18px}
+.lang button{border:1px solid var(--ln);background:none;color:var(--fg);border-radius:999px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer}.lang button.on{background:var(--fg);color:var(--bg)}
+h1{font-size:clamp(32px,6vw,52px);letter-spacing:-1px;line-height:1.08;margin:36px 0 12px}
+.lead{color:var(--mu);font-size:19px;max-width:640px}
+h2{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mu);margin:44px 0 12px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:18px}.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0 0 10px;color:var(--mu);font-size:15px}
+code{background:var(--bg);border:1px solid var(--ln);border-radius:6px;padding:2px 7px;font-size:13px;word-break:break-all}
+a{color:var(--ac);text-decoration:none}.btn{display:inline-block;background:var(--ac);color:#fff;border-radius:999px;padding:10px 20px;font-weight:600;font-size:15px}
+.btn.g{background:none;color:var(--ac);border:1px solid var(--ln)}.tag{font-size:12px;border:1px solid var(--ln);border-radius:999px;padding:2px 10px;color:var(--mu)}
+.note{color:var(--mu);font-size:14px}footer{border-top:1px solid var(--ln);margin-top:50px;padding-top:20px}
+[data-l]{display:none}html[lang=es] [data-l=es],html[lang=en] [data-l=en]{display:revert}
+</style>
+<main>
+<nav><b>Taller</b><span class="lang"><button id="es" class="on">ES</button> <button id="en">EN</button></span></nav>
+
+<h1 data-l="es">Herramientas pequeñas que funcionan.</h1><h1 data-l="en">Small tools that just work.</h1>
+<p class="lead" data-l="es">Un taller de herramientas gratuitas y de código abierto para desarrolladores y negocios. Sin cuentas, sin rastreo, sin dependencias innecesarias.</p>
+<p class="lead" data-l="en">A studio of free, open-source tools for developers and small businesses. No accounts, no tracking, no unnecessary dependencies.</p>
+<p><a class="btn" href="#tools"><span data-l="es">Ver herramientas</span><span data-l="en">See the tools</span></a> <a class="btn g" href="https://github.com/M4k0y/taller/issues/new/choose"><span data-l="es">Pedir una herramienta</span><span data-l="en">Request a tool</span></a></p>
+
+<h2 id="tools"><span data-l="es">Herramientas</span><span data-l="en">Tools</span></h2>
+<div class="grid">
+<div class="card"><h3>Dev Hub</h3><p data-l="es">Aprende a programar creando tu propia app: 10 módulos, tareas y quizzes. Se instala en el móvil.</p><p data-l="en">Learn to code by building your own app: 10 modules, tasks and quizzes. Installable on your phone.</p><a class="btn" href="https://m4k0y.github.io/devhub/"><span data-l="es">Abrir</span><span data-l="en">Open</span></a></div>
+<div class="card"><h3>gh-resumen</h3><p data-l="es">Resumen de cualquier repositorio de GitHub en el terminal.</p><p data-l="en">Summarise any GitHub repository in your terminal.</p><code>node bin/gh-resumen.js user/repo</code><p style="margin-top:10px"><a href="https://github.com/M4k0y/gh-resumen">GitHub →</a></p></div>
+<div class="card"><h3>enlaces-rotos</h3><p data-l="es">Encuentra enlaces rotos en Markdown y HTML. Apto para CI.</p><p data-l="en">Find broken links in Markdown and HTML. CI friendly.</p><code>npx github:M4k0y/enlaces-rotos docs/</code><p style="margin-top:10px"><a href="https://github.com/M4k0y/enlaces-rotos">GitHub →</a></p></div>
+</div>
+<p class="note" data-l="es">Todo es MIT. Los datos que apuntas en Dev Hub se quedan en tu navegador.</p>
+<p class="note" data-l="en">Everything is MIT-licensed. Data you enter in Dev Hub stays in your browser.</p>
+
+<h2><span data-l="es">¿Necesitas algo a medida?</span><span data-l="en">Need something custom?</span></h2>
+<div class="card">
+<p data-l="es">Diseño herramientas pequeñas a medida: scripts, calculadoras, GitHub Actions, webs estáticas. Código fuente, README, pruebas y una ronda de ajustes. Precios cerrados antes de empezar.</p>
+<p data-l="en">I design small custom tools: scripts, calculators, GitHub Actions, static sites. Source code, README, tests and one round of changes. Fixed price agreed before starting.</p>
+<p class="note" data-l="es">Estoy empezando: todavía no hay clientes ni reseñas, y no los voy a inventar. Trabajo con herramientas de IA y reviso y pruebo cada entrega.</p>
+<p class="note" data-l="en">I'm just starting out: there are no clients or reviews yet, and I won't invent any. I work with AI tools and review and test every delivery.</p>
+<a class="btn" href="https://github.com/M4k0y/taller/issues/new/choose"><span data-l="es">Contar qué necesitas</span><span data-l="en">Tell me what you need</span></a>
+<p class="note" style="margin-top:10px" data-l="es">Por favor, no incluyas datos privados en el issue.</p><p class="note" style="margin-top:10px" data-l="en">Please don't include private data in the issue.</p>
+</div>
+
+<footer class="note">© 2026 Álvaro Guevara · <a href="https://github.com/M4k0y">github.com/M4k0y</a></footer>
+</main>
+<script>
+function setLang(l){document.documentElement.lang=l;document.getElementById('es').classList.toggle('on',l=='es');document.getElementById('en').classList.toggle('on',l=='en');try{localStorage.lang=l}catch(e){}}
+document.getElementById('es').onclick=()=>setLang('es');document.getElementById('en').onclick=()=>setLang('en');
+let l='es';try{l=localStorage.lang||((navigator.language||'es').startsWith('es')?'es':'en')}catch(e){}setLang(l);
+</script>
+</html>
